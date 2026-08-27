@@ -7,4 +7,4 @@ function botaoClicado () {console.log ("fui clicado");let texto =
 botao.querySelector("apan");if(curtiu === false) {texto.texContent++;curtiu =true;
 }
 }
-}
+})
